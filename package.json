@@ -1,0 +1,71 @@
+{
+  "name": "remark-youtube-facade",
+  "version": "1.0.0",
+  "description": "Remark plugin, optional Astro integration, and zero-cookie click-to-load YouTube facade that caches and converts video thumbnails at build time.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "Ed Stuurman",
+    "url": "https://www.stuurman.com"
+  },
+  "homepage": "https://github.com/edstuurman/remark-youtube-facade#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/edstuurman/remark-youtube-facade.git"
+  },
+  "bugs": {
+    "url": "https://github.com/edstuurman/remark-youtube-facade/issues"
+  },
+  "keywords": [
+    "remark",
+    "remark-plugin",
+    "youtube",
+    "facade",
+    "lite-youtube",
+    "performance",
+    "privacy",
+    "astro",
+    "withastro",
+    "astro-integration",
+    "unified",
+    "webp"
+  ],
+  "peerDependencies": {
+    "sharp": ">=0.33.0"
+  },
+  "peerDependenciesMeta": {
+    "sharp": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    },
+    "./thumbnails": {
+      "types": "./src/thumbnails.d.ts",
+      "import": "./src/thumbnails.js"
+    },
+    "./astro": {
+      "types": "./src/astro.d.ts",
+      "import": "./src/astro.js"
+    },
+    "./client": {
+      "types": "./src/client.d.ts",
+      "import": "./src/client.js"
+    },
+    "./styles.css": "./src/styles.css"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}
